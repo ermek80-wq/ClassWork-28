@@ -13,9 +13,12 @@ public class Main {
         
         // каждый кот должен уметь выполнять что-то своё
         var cats = new ArrayList<ActiveCat>();
-        cats.add(new ActiveCat(???));
-        cats.add(new ActiveCat(???));
-        cats.add(new ActiveCat(???));
+        cats.add(new ActiveCat(ActiveCat::jump));
+        cats.add(new ActiveCat(ActiveCat::sleep));
+        cats.add(new ActiveCat(ActiveCat::eat));
+        cats.add(new ActiveCat(ActiveCat::walk));
+        cats.add(new ActiveCat(ActiveCat::hunt));
+        cats.add(new ActiveCat(ActiveCat::washing));
         // добавьте ещё два-три кота, с совершенно другими действиями
 
         cats.forEach(ActiveCat::doAction);

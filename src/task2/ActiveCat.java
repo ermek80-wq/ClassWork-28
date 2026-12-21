@@ -34,6 +34,16 @@ public final class ActiveCat {
     /*****/
     // Действия доступные для котов
 
+    public static String washing(){
+        return "Я умываюсь!";
+    }
+    public static String hunt(){
+        return "Я охочусь!";
+    }
+    public static String walk(){
+        return "Я гуляю!";
+    }
+
     public static String jump() {
         return "Я прыгаю!";
     }
