@@ -14,6 +14,12 @@ public class Main {
         cats.sort(Cat.catNameAge);
         Printer.print(cats);
 
+        cats.removeIf(cat1 -> cat1.getColor() == Cat.Color.TABBY);
+        Printer.print(cats);
+
+        cats.removeIf(cat2 -> cat2.getName().length() == 5 );
+        Printer.print(cats);
+
 
 
 
